@@ -1,0 +1,20 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#111111"/>
+  <rect width="1600" height="1000" fill="url(#paint0_radial)"/>
+  <path d="M0 720C210 620 390 645 570 710C760 779 955 875 1206 742C1345 668 1468 660 1600 694V1000H0V720Z" fill="#C91921"/>
+  <path d="M146 676H1454" stroke="#F8D34F" stroke-width="3" stroke-dasharray="18 18"/>
+  <rect x="225" y="225" width="1150" height="350" rx="30" fill="#fff" fill-opacity=".09"/>
+  <rect x="284" y="284" width="218" height="222" rx="18" fill="#fff" fill-opacity=".18"/>
+  <rect x="540" y="284" width="218" height="222" rx="18" fill="#fff" fill-opacity=".13"/>
+  <rect x="796" y="284" width="218" height="222" rx="18" fill="#fff" fill-opacity=".16"/>
+  <rect x="1052" y="284" width="218" height="222" rx="18" fill="#fff" fill-opacity=".11"/>
+  <circle cx="800" cy="430" r="110" fill="#C91921"/>
+  <path d="M742 457C786 361 860 319 944 305C914 407 841 467 742 457Z" fill="#F8D34F"/>
+  <path d="M760 480C823 472 879 446 929 399" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(806 500) rotate(90) scale(620 872)">
+      <stop stop-color="#333333"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+  </defs>
+</svg>
